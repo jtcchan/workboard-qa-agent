@@ -1,5 +1,7 @@
 # Workboard QA Agent
 
+> **Superseded by [Crosscheck](https://github.com/2xgrowthagency/workboard-verify).** Use Crosscheck for new work. This plugin still runs for tasks that name `$independent-verification`. Installed copies do not change.
+
 A Codex plugin that independently verifies completed work, recommendations, and QA processes against raw evidence in a read-only session.
 
 Use it when you want a separate reviewer before handing off work or acting on a finding. Requires [Codex CLI](https://learn.chatgpt.com/docs/developer-commands#codex-plugin) with `codex plugin` support, a working Codex session, and read access to the target and its evidence. Workboard is not required.

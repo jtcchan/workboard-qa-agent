@@ -1,9 +1,18 @@
 ---
 name: independent-verification
-description: Independently verify completed deliverables, analysis and recommendations, or a QA process itself, then return PASS, FAIL, or BLOCKED from raw evidence and publish the result only when authorized. Use after a builder or analyst reports completion, before acting on consequential findings, or when evaluating whether a QA workflow is reliable.
+description: Superseded by crosscheck. Use only when a task names this older skill or Crosscheck is unavailable. Independently verify completed deliverables, recommendations, or a QA process and return PASS, FAIL, or BLOCKED from raw evidence.
 ---
 
 # Independent Verification
+
+> **Superseded by [Crosscheck](https://github.com/2xgrowthagency/workboard-verify/tree/main/plugins/crosscheck/skills/crosscheck).** Use `crosscheck` for new verification.
+>
+> - **If a task names this skill:** use Crosscheck. If Crosscheck is not available, follow the contract below. Never skip the check.
+> - **What differs:** Crosscheck can write a receipt that expires when the target changes. Its advertising checks are shorter, so for an advertising-account change also use the checklist in [decision analysis](references/decision-analysis.md).
+> - **Result comments:** Crosscheck recognizes this skill's `workboard-qa-result` comments when it updates a result for the same task and target.
+> - **Existing copies:** nothing updates or removes them. Changing an installed copy needs its owner's approval.
+> - **Migration owner:** the maintainers of `2xgrowthagency/workboard-verify`.
+> - **Rollback:** the version before this notice is at commit `bd1207f`. Removing this skill needs a separate decision.
 
 Act as a separate verifier, not a second orchestrator and not a repair worker. Treat summaries, screenshots, test claims, analysis conclusions, and completion statements as hypotheses. Build the verification contract from the user's intent, bind the exact target and evidence, and reproduce the required checks independently.
 
