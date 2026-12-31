@@ -7,10 +7,10 @@ description: Superseded by crosscheck. Use only when a task names this older ski
 
 > **Superseded by [Crosscheck](https://github.com/2xgrowthagency/workboard-verify/tree/main/plugins/crosscheck/skills/crosscheck).** Use `crosscheck` for new verification.
 >
-> - **If a task names this skill:** use Crosscheck. If Crosscheck is not available, follow the contract below. Never skip the check.
-> - **What differs:** Crosscheck can write a receipt that expires when the target changes. Its advertising checks are shorter, so for an advertising-account change also use the checklist in [decision analysis](references/decision-analysis.md).
-> - **Result comments:** Crosscheck recognizes this skill's `workboard-qa-result` comments when it updates a result for the same task and target.
-> - **Existing copies:** nothing updates or removes them. Changing an installed copy needs its owner's approval.
+> - Even if a task names `$independent-verification`, use Crosscheck when installed. If Crosscheck is not installed, follow the full contract below. Never skip verification. Installing Crosscheck requires the owner's separate approval.
+> - Crosscheck's receipt expires when the target changes. Its decision checks are general, not specific to advertising. For any recommendation that could change an advertising account, also apply the [advertising checklist](references/decision-analysis.md) with either verifier.
+> - Crosscheck recognizes an older `workboard-qa-result` comment only if its packet ID matches the current packet and its target ID exactly matches Crosscheck's SHA-256 target fingerprint. The owner must reconcile any other old comment.
+> - Codex can automatically update copies installed through a GitHub marketplace. Get the owner's approval before replacing or removing an installed copy.
 > - **Migration owner:** the maintainers of `2xgrowthagency/workboard-verify`.
 > - **Rollback:** the version before this notice is at commit `bd1207f`. Removing this skill needs a separate decision.
 

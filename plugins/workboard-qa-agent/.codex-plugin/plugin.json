@@ -1,7 +1,7 @@
 {
   "name": "workboard-qa-agent",
   "version": "0.2.2",
-  "description": "Independent, evidence-first QA for completed work, decision-support analysis, and QA processes.",
+  "description": "Superseded by Crosscheck. Independent, evidence-first QA for completed work, decision-support analysis, and QA processes.",
   "author": {
     "name": "John Chan",
     "url": "https://github.com/jtcchan"

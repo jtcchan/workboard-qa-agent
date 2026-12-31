@@ -1,6 +1,6 @@
 # Workboard QA Agent
 
-> **Superseded by [Crosscheck](https://github.com/2xgrowthagency/workboard-verify).** Use Crosscheck for new work. This plugin still runs for tasks that name `$independent-verification`. Installed copies do not change.
+> **Superseded by [Crosscheck](https://github.com/2xgrowthagency/workboard-verify).** Use Crosscheck when installed, even if a task names `$independent-verification`. Otherwise, follow this plugin's full verification instructions. Get the owner's approval before installing either plugin.
 
 A Codex plugin that independently verifies completed work, recommendations, and QA processes against raw evidence in a read-only session.
 
